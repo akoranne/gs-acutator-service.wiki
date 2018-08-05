@@ -5,8 +5,8 @@ Welcome to the `gs-acutator-service` service wiki!
 
 ### In Development Version
 
-The snapshot version is [[/environments/develop/environment.json|Snapshot Version]]
+The Snapshot Version is [[/environments/develop/environment.json]]
 
 ### Release Version
 
-The release version is [[/environments/master/environment.json|Release Version]]
+The Release Version is [[/environments/master/environment.json]]
