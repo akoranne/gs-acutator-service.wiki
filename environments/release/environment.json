@@ -1,0 +1,8 @@
+{
+  "environment": "stage-prod",
+  "branch": "master",
+  "current-version": {
+    "version": "0.1.0",
+    "date-verified": "20180805101154"
+  }
+}

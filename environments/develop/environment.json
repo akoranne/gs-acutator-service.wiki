@@ -1,0 +1,8 @@
+{
+  "environment": "dev-test",
+  "branch": "develop",
+  "current-version": {
+    "version": "0.1.0",
+    "date-verified": "20180805101049"
+  }
+}
